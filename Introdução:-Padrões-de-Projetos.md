@@ -11,7 +11,7 @@ Padrões são como um conjunto de ferramentas para soluções de problemas comun
 <hr>
 
 # Padrões utilizados em nossa aplicação
-# Factory Method
+## Factory Method
 ### Propósito
 O Factory Method é um padrão criacional de projeto que fornece uma interface para criar objetos em uma superclasse, mas permite que as subclasses alterem o tipo de objetos que serão criados.
 
