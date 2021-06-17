@@ -11,6 +11,7 @@ O Factory Method é um padrão criacional de projeto que fornece uma interface p
 * O Factory Method separa o código de construção do produto do código que realmente usa o produto. Portanto, é mais fácil estender o código de construção do produto independentemente do restante do código.
 <hr>
 # Bridge
+
 ### Propósito
 O Bridge é um padrão de projeto estrutural que permite que você divida uma classe grande ou um conjunto de classes intimamente ligadas em duas hierarquias separadas—abstração e implementação—que podem ser desenvolvidas independentemente umas das outras.
 
