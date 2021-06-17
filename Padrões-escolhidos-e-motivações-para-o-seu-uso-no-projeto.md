@@ -23,7 +23,8 @@ O Bridge é um padrão de projeto estrutural que permite que você divida uma cl
 * Quanto maior a classe se torna, mais difícil é de entender como ela funciona, e mais tempo se leva para fazer mudanças. As mudanças feitas para uma das variações de funcionalidade podem precisar de mudanças feitas em toda a classe, o que quase sempre resulta em erros ou falha em lidar com efeitos colaterais.
 <hr>
 # Strategy
-###  Propósito
+
+### Propósito
 O Strategy é um padrão de projeto comportamental que permite que você defina uma família de algoritmos, coloque-os em classes separadas, e faça os objetos deles intercambiáveis.
 
 ![](https://refactoring.guru/images/patterns/content/strategy/strategy.png)
