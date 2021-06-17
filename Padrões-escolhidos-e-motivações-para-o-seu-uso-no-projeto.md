@@ -10,6 +10,7 @@ O Factory Method é um padrão criacional de projeto que fornece uma interface p
 
 * O Factory Method separa o código de construção do produto do código que realmente usa o produto. Portanto, é mais fácil estender o código de construção do produto independentemente do restante do código.
 <hr>
+
 # Bridge
 
 ### Propósito
